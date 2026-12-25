@@ -1,2 +1,0 @@
-# REVLINE-Source
-Race Game
